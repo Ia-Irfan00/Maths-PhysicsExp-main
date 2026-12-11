@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cc3k2d1gcpf6h"]
+
+[ext_resource type="Script" uid="uid://dly5nd6k4ftov" path="res://Distance_Check.gd" id="1_fe67b"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_xrivr"]
+
+[sub_resource type="SphereMesh" id="SphereMesh_13qdw"]
+
+[node name="RangeCheck" type="Node" unique_id=451718167]
+script = ExtResource("1_fe67b")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=115693576]
+mesh = SubResource("SphereMesh_xrivr")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=407657889]
+mesh = SubResource("SphereMesh_13qdw")
