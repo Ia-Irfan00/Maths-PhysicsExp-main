@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cxw1s1ng2vl5b"]
+
+[ext_resource type="Script" uid="uid://cdspp2q14uwkx" path="res://Surds.gd" id="1_y2vpi"]
+
+[node name="Node" type="Node" unique_id=1790786920]
+script = ExtResource("1_y2vpi")
