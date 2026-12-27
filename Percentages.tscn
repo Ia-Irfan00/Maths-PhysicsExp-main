@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://i225vqy7hrop"]
+
+[ext_resource type="Script" uid="uid://bbwjrtom7is8n" path="res://percentages.gd" id="1_23ydq"]
+
+[node name="Node" type="Node" unique_id=2066036149]
+script = ExtResource("1_23ydq")
